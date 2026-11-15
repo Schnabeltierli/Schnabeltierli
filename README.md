@@ -1,5 +1,5 @@
 ## Hi there 👋 I build
-Financial analytics, data pipelines and visualizations
+Financial analytics and visualizations
 
 ## Projects
 - Cashflow planner (Python + Chart.js)
@@ -8,9 +8,9 @@ Financial analytics, data pipelines and visualizations
 - Company data pipeline (WIP)
 
 ## Focus
-- Market data systems
+- Decision models
 - Forecasting / analytics
-- Python (FastAPI), Julia · Postgres · d3.js / Chart.js
+- Julia · Python (FastAPI) · Postgres · d3.js / Chart.js
 
 <!--
 **Schnabeltierli/Schnabeltierli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
